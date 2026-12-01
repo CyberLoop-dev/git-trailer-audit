@@ -1,0 +1,7 @@
+Add release metadata checks
+
+Validate trailers before publishing a release.
+
+Signed-off-by: Ada Example <ada@example.com>
+Co-authored-by: Lin Example <lin@example.com>
+Reviewed-by: Sam Example <sam@example.com>
